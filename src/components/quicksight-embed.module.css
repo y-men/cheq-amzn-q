@@ -1,0 +1,71 @@
+/* quicksight-embed.module.css */
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;  /* Reduced from 1rem */
+    width: 100%;
+    height: calc(100vh - 100px);  /* Take up full viewport height minus some padding */
+}
+
+.title {
+    margin: 0;
+    font-size: 1.25rem;  /* Slightly smaller title */
+    font-weight: 600;
+    color: #1f2937;
+    padding: 0.5rem 0;  /* Add some vertical padding */
+}
+
+.embedContainer {
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    background-color: white;
+    flex: 1;  /* Take up remaining space */
+    min-height: 0;  /* Allows container to shrink */
+}
+
+/* Variants */
+.default {
+    padding: 0.5rem;  /* Reduced from 1rem */
+}
+
+.minimal {
+    padding: 0;
+}
+
+.minimal .title {
+    display: none;
+}
+
+.fullscreen {
+    padding: 0;
+    height: 100vh;
+}
+
+.fullscreen .embedContainer {
+    border: none;
+    border-radius: 0;
+    height: 100%;
+}
+
+/* Dashboard specific styles */
+.container[data-type="Dashboard"] .embedContainer {
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+}
+
+/* Q&A specific styles */
+.container[data-type="GenerativeQnA"] .embedContainer {
+    background-color: #f9fafb;
+}
+
+/* Media queries for responsive design */
+@media (max-width: 768px) {
+    .container {
+        gap: 0.25rem;  /* Even smaller gap on mobile */
+        height: calc(100vh - 20px);  /* Less padding on mobile */
+    }
+
+    .title {
+        font-size: 1.125rem;
+    }
+}

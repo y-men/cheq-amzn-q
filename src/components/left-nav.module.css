@@ -1,0 +1,57 @@
+.layout {
+    display: flex;
+    min-width: 80vw;
+    min-height: 80vh
+}
+
+.sidebar {
+    position: absolute;
+    width: 150px;
+    padding: 20px;
+    left: 0;
+    border-right: 1px solid #ccc;
+}
+
+.navList {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navItem {
+    padding: 10px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.navItem:hover {
+    font-weight: bold;
+}
+
+.navItem.active {
+    font-weight: bold;
+}
+
+.main {
+    flex: 1;
+    margin-left: 20px; /* Same as sidebar width */
+    /*overflow-y: auto;*/
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+        padding: 10px;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 10px;
+    }
+}

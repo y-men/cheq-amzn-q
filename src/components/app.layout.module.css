@@ -1,0 +1,65 @@
+/* AppLayout.module.css */
+.layout {
+    display: flex;
+    min-width: 80vw;
+    min-height: 80vh;
+}
+
+.sidebar {
+    position: fixed;
+    width: 150px;
+    height: 100vh;
+    padding: 20px;
+    left: 0;
+    border-right: 1px solid #ccc;
+    background-color: white;
+}
+
+.navList {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navItem {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    text-align: left;
+}
+
+.navItem:hover {
+    font-weight: bold;
+}
+
+.navItem.active {
+    font-weight: bold;
+    color: #0066cc;
+}
+
+.main {
+    flex: 1;
+    margin-left: 190px; /* sidebar width (150px) + padding */
+    padding: 20px;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+        padding: 10px;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 10px;
+    }
+}

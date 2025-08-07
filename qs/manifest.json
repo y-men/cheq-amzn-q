@@ -1,0 +1,16 @@
+{
+  "fileLocations": [
+    {
+      "URIPrefixes": [
+        "s3://combotag-tracker-logs-us-east-1-new-dev/search_api_tracker/date=2025-01-01",
+        "s3://combotag-tracker-logs-us-east-1-new-dev/search_api_tracker/date=2025-01-02"
+
+      ]
+    }
+  ],
+  "globalUploadSettings": {
+    "format": "JSON",
+    "textqualifier": "\"",
+    "containsHeader": "false"
+  }
+}
